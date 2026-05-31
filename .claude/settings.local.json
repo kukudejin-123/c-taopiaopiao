@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql -h 127.0.0.1 -P 3306 -u root -pasdf785709076@ -e \"USE \\\\`c#\\\\`; SHOW TABLES;\")",
+      "Bash(mysql -h 127.0.0.1 -P 3306 -u root -pasdf785709076@ -e \"USE \\\\`c#\\\\`; DESCRIBE users; DESCRIBE movies; DESCRIBE cinemas; DESCRIBE cinema_halls; DESCRIBE screenings; DESCRIBE seats; DESCRIBE orders; DESCRIBE order_items; DESCRIBE zg_info;\")",
+      "Bash(mysql *)",
+      "Bash(dotnet build *)",
+      "Bash(dotnet run *)",
+      "Bash(taskkill /F /IM zb2026.exe)",
+      "Bash(powershell -Command \"Get-Process zb2026 -ErrorAction SilentlyContinue | Stop-Process -Force\")",
+      "Bash(start dotnet *)",
+      "Bash(taskkill /f /im zb2026.exe)",
+      "Bash(taskkill /f /im dotnet.exe)",
+      "Bash(rm -f \"D:\\\\C#\\\\WinFormsApp1\\\\bin\\\\Debug\\\\net10.0-windows\\\\zb2026.exe\" \"D:\\\\C#\\\\WinFormsApp1\\\\bin\\\\Debug\\\\net10.0-windows\\\\zb2026.dll\")",
+      "Bash(taskkill /f /pid 19280)",
+      "Bash(taskkill /f /pid 19196)",
+      "Bash(rm -f bin/Debug/net10.0-windows/zb2026.exe bin/Debug/net10.0-windows/zb2026.dll)",
+      "Bash(taskkill /F /IM dotnet.exe)",
+      "WebSearch",
+      "WebFetch(domain:www.goldposter.com)",
+      "WebFetch(domain:movie.douban.com)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "Bash(curl *)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}

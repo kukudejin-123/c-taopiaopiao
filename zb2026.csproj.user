@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FrmAddMovie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAddScreening.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmAddZgInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAdminMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCouponSelect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCustomerLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCustomerMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmEntry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmMyCoupons.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmMyOrders.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmOrderConfirm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmRegister.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSeatSelection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmzgInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
